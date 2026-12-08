@@ -1,0 +1,22 @@
+{
+  "name": "Arcana 1st Year Study Tracker",
+  "short_name": "Arcana Year 1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF8FC",
+  "theme_color": "#633D8B",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
